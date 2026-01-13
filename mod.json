@@ -11,7 +11,9 @@
 	"name": "67",
 	"version": "1.0.0",
 	"developer": "bosg",
-	"description": "Just wait for attempt 67.",
+	"description": "Shows an overlay and plays a sound on attempt 67.",
+
+	"tags": ["joke", "offline"],
 
 	"resources": {
 		"files": [
